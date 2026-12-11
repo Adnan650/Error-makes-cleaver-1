@@ -1,3 +1,3 @@
-let arr= 1+2;
+let arr= 1+2+1;
 
 console.log(arr);
