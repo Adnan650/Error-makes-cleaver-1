@@ -71,25 +71,51 @@
 
 
 
-// closures
+// // closures
 
-function counter() {
-    let count = 0;
+// function counter() {
+//     let count = 0;
 
-    return function () {
-        count = count + 1;
-        console.log(count);
-    }
-}
+//     return function () {
+//         count = count + 1;
+//         console.log(count);
+//     }
+// }
 
-let count = counter();
-// console.log(count)
-count();
-count();
-count();
+// let count = counter();
+// // console.log(count)
+// count();
+// count();
+// count();
 
-let count1 = counter();
-// console.log(count)
-count1();
-count();
-count1();
+// let count1 = counter();
+// // console.log(count)
+// count1();
+// count();
+// count1();
+
+
+
+// Data type - Primitive and Non-primitive
+
+let a = 1
+let b = "string"
+let c = true
+
+console.log(typeof a)
+console.log(typeof b)
+console.log(typeof c)
+console.log(typeof undefined)
+
+console.log(typeof null) // => js error
+
+//& Non-primitive
+
+let arr = [1, 2]
+let obj = { name: "vijay" }
+
+console.log(typeof arr)
+console.log(typeof obj)
+
+
+
