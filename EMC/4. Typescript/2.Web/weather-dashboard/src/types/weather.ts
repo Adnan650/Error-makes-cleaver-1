@@ -6,4 +6,3 @@ export interface Weather {
 }
 
 
-// 4 17, 32.44
