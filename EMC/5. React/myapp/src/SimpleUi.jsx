@@ -15,6 +15,8 @@ function SimpleUi() {
       <main></main>
 
       <footer></footer>
+
+      
     </>
   );
 }
