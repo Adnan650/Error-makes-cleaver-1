@@ -32,4 +32,4 @@ function Vijay(props) {
 export default Vijay;
 
 
-// w5, -27
+// w5, -18
