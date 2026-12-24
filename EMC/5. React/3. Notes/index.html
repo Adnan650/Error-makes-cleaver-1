@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+
+      let arr = [1, 2, 3, 4];
+
+      let idx = 2;
+
+      let filteredData = arr.filter(function (data, index) {
+        if (index !== idx) {
+          return true;
+        }
+        return false;
+      });
+
+      console.log(filteredData);
+
+    //   --
+    </script>
+  </body>
+</html>

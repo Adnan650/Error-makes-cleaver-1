@@ -14,9 +14,10 @@ function SimpleUi() {
 
       <main></main>
 
-      <footer></footer>
-
-      
+      <footer>
+        <h3>2026 VIJAY's WEBSITE</h3>
+        <h3>Registered Charity</h3>
+      </footer>
     </>
   );
 }
