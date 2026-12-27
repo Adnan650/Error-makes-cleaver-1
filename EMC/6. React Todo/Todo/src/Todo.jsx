@@ -3,6 +3,7 @@ import { useState } from "react";
 function Todo() {
   let [input, setInput] = useState("");
   let [items, setItems] = useState([]);
+  let [checked, setChecked] = useState([]);
 
   function handleSubmit(e) {
     e.preventDefault();
@@ -21,9 +22,24 @@ function Todo() {
       }
     });
 
-    setItems([...filteredData])
+    setItems([...filteredData]);
+    console.log("index", idx);
+  }
 
-    console.log("del index", idx);
+  function handleChecked(idx) {
+    if (checked.includes(idx)) {
+      let filteredData = checked.filter(function (data, index) {
+        if (idx !== data) {
+          return true;
+        } else {
+          return false;
+        }
+      });
+      setChecked([...filteredData]);
+    } else {
+      checked.push(idx);
+      setChecked([...checked]);
+    }
   }
 
   return (
@@ -43,7 +59,7 @@ function Todo() {
         {items.map(function (item, idx, items) {
           return (
             <>
-              <li>
+              <li className={checked.includes(idx) ? "checked" : ""}>
                 {item}
                 <button
                   onClick={function () {
@@ -51,6 +67,14 @@ function Todo() {
                   }}
                 >
                   Delete
+                </button>{" "}
+                <button
+                  onClick={function () {
+                    handleChecked(idx);
+                  }}
+                >
+                  {" "}
+                  {checked.includes(idx) ? "Untick" : "Tick"}{" "}
                 </button>
               </li>
             </>
@@ -63,4 +87,4 @@ function Todo() {
 
 export default Todo;
 
-// -23.00
+// -8.39
